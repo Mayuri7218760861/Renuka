@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport"
+        content="Width=device-width,initial-scale=1.0">
+        <title>Birds</title>
+        </body>
+        <style>
+        .menu-icon{
+            display: none;
+            font-size: 28px;
+            color: white;
+            cursor: pointer;
+        } 
+        @media (max-width: 768px) {
+            .menu-icon{
+                display: none;
+            }
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                background: #0d5c46;
+                position: absolute;
+                top:60;
+                right: 0;
+                width: 200px;
+                text-align: center;
+            }
+            .nav-links li {
+                padding: 10px;
+            }
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #0d5c46;
+            color:white;
+        } 
+        nav h1 {
+            color: #f5d76e;
+        }
+        .logo{
+            font-size: 22px;
+            font-weight: bold;
+            height: 50px;
+        } 
+            body{
+                margin:0;
+                padding: 0;
+                font-family: Arial,sans-serif;
+                background-color: #f4f4f4;
+            }
+            .logo img{
+                 width: 60px;
+                 height: 48px;
+            }
+            nav h1{
+                color:#f5d76e;
+                margin: 0;
+                font-size: 28px;
+            }
+            nav ul{
+                list-style:none;
+                display: flex;
+                gap: 30px;
+                margin: 0;
+            }
+            nav ul li{
+                display: inline;
+            }
+            nav ul li a{
+                text-decoration: none;
+                color:#fff;
+                font-size: bold;
+                transition: 0.3s;
+                position: relative;
+                padding: 5px 0;
+            }
+            nav ul li a::after {
+                content: "";
+                position: absolute;
+                width: 0%;
+                height: 2px;
+                background: gold;
+                left:0;
+                bottom:-3px;
+                transition: 0.3s;
+            }
+            nav ul li a:hover::after {
+                width:100%;
+                color:#f5d76e;
+            }
+            header{
+                background-color: teal; 
+                height:300px;
+                position: relative;
+                color:white;
+                text-align:center;
+                padding:20px;
+            }
+            nav{
+                display: block;
+                align-items: center;
+                 }
+                 .logo-nav {
+                    display: flex;
+                   align-items: center;
+                   gap:40px
+                 }
+            .overlay{
+                background: rgba(196, 175, 175, 0.6);
+                height:100%;
+                text-align: center;
+                padding-top:80px;
+            }
+            h1{
+                font-size: 22px;
+                margin-bottom: 20px;
+            }
+
+            .contact{
+                background:#3e5f73;
+                color:White;
+                padding:40px;
+             }
+             .contact textarea{
+                width:300px;
+                padding:10px;
+                margin:8px 0;
+                border:none;
+             }
+             .contact button{
+                padding:10px 20px;
+                border: none;
+                background: black;
+                color: white;
+                cursor:pointer;
+             }
+            header {
+                background:#2a6f97;
+                color:white;
+                padding:1px 30px;
+                text-align:center;
+                height: 60px;
+            }
+            nav a {
+                 color:white;
+                 margin:10px;
+                 text-decoration:none;
+                 font-weight:bold;
+                 font-size:18px;
+            }
+            section {
+                padding:40px;
+            }
+            footer {
+                background: #2a6f97;
+                color:white;
+                text-align: center;
+                padding: 15px;
+                margin-top: 30px;
+            }
+            .logo{
+                font-size: 50;
+                height:"200px";
+                width:"200px";
+            }
+            .home-img {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: 40px;
+            }
+            .home-imgage img {
+                width:80%;
+                max-width: 80;
+                border-radius:10px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            }
+            img{
+                width:100%;
+                height: 300px;
+                object-fit: cover;
+                margin-bottom:20px;
+                border-radius: 10px;
+            }
+                 
+        </style>
+           </head>
+    <body>
+        
+            <nav>
+                    <div class="logo">
+                        
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9nn_jkuNFG0TNUPeGCrRnuS6Wr2vF504Z_gGV6jtoRA&s" alt="height="5px" width="50px"></div>
+        <header>
+           
+                <ul class="nav-links">
+                    <h1>Birds Galary</h1>
+                    <li><a href="#"class="active">Home</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="Contact Us.html">Contact Us</a></li>
+                </ul>
+                <div class="menu-icon"
+                onclick="toggleMenu()">
+            
+            </div>
+            </nav>
+          <div class="slide">
+            </div>
+
+        </div>
+    </div>
+        
+        </header>
+        <section class="hero">
+            <h1>Welcome to Bird Website</h1>
+        </section>
+        <section class="gallery">
+            <h2>Beautiful Birds</h2>
+        <section class="home-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD33G3DjV9CelSwjJR54bb-NEBar8vlCTVgg&s" alt="height="1000px" width="500px">
+            <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCA8V4ipJYPmeVaEkXo2NNALXRkjKOIE81pg&s alt="height="500px" width="500px">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAJACyMHZLGqHkdXRI8l1r-udmg9Poawvv8A&s" alt="height="500px" width="500px">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5AZ2VpGbndeMpy-7Xe0ECaJeo3L3jWETF6A&s" alt="height="500px" width="500px">
+        </section>
+        <footer>
+            <p>2026 Bird Related</p>
+        </footer>
+        <script>
+            function toggleMenu(){
+                let menu =
+                document.querySelector(".nav-links");
+                if(menu.style.display ==="flex") {
+                    menu.style.display = "flex";
+                }
+            }
+            }
+            function join() {
+                alert("Thanks for Joining Bird Count India!");
+            }
+        </script>
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-box">
+                <p><strong>Adress:</strong> Shree Ram Nagar,Farola Tanda,Bidkin</p>
+                <p><strong>Phone:</strong> +91 721870861</p>
+                <p><strong>Email:</strong>Renuka@gmail.com</p>
+            </div>
+            </section>
+               
